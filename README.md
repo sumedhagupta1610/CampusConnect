@@ -9,8 +9,8 @@ It aims to solve the problem of scattered academic information by providing dedi
 ## 🔗 Project Links
 
 - **GitHub Repository:** [CampusConnect](https://github.com/sumedhagupta1610/CampusConnect)
-- **Live Demo:** Coming Soon
-- **Demo Video:** Coming Soon
+- **Live Demo:** [View CampusConnect](https://6b0bf9ae47e67f74f6bf4f5e--splendorous-jelly-8d78b4.netlify.app/)
+- **Demo Video:** [Watch Project Demo](https://youtu.be/CfCK8i5NQas)
 
 ## 🚀 Features
 
@@ -30,6 +30,7 @@ It aims to solve the problem of scattered academic information by providing dedi
 - Separate interface experiences for comparison.
 
 ### 4. Flagsmith Integration
+
 CampusConnect uses Flagsmith for feature flags and A/B experimentation.
 
 Experiments are configured for:
